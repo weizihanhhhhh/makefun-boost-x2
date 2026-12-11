@@ -1,3 +1,7 @@
+[![make.fun bounty](https://make.fun/badge/boost-x-daily-20261210-2000.svg)](https://make.fun/bounty/boost-x-daily-20261210-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261210-2000/weizihanhhhhh/makefun-boost-x2/rank.svg)](https://make.fun/bounty/boost-x-daily-20261210-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261210-2000/weizihanhhhhh/makefun-boost-x2/reward.svg)](https://make.fun/bounty/boost-x-daily-20261210-2000)
+
 # A make.fun boost-posts starter
 
 A working entry for one of make.fun's bounties for boosting make.fun's newest posts on X: you make up to 4 posts of
